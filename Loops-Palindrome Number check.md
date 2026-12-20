@@ -16,7 +16,30 @@ To write a Python program that checks whether a given number is a **palindrome**
    - Else, print that it is not a palindrome.
 
 ## 🧾 Program
-Add code Here
-## Output
+```
+num = int(input("Enter a number: "))
 
+temp = num
+rev = 0
+
+while num > 0:
+    digit = num % 10
+    rev = rev * 10 + digit
+    num = num // 10
+
+if temp == rev:
+    print("The number is a Palindrome")
+else:
+    print("The number is not a Palindrome")
+```
+## Output
+```
+Enter a number: 121
+The number is a Palindrome
+
+Enter a number: 123
+The number is not a Palindrome
+```
 ## Result
+
+The Python program to check whether a given number is a palindrome using a while loop was executed successfully.
